@@ -43,7 +43,7 @@ Pick **3 or 4 bullets** depending on space on your resume:
 >
 > 📊 *Currently completing the interactive 4-page Power BI executive dashboard (data model, theme, and risk-scored target list are already live in the repo).*
 >
-> 🔗 Repo link: `[Add your GitHub URL here]`
+> 🔗 Repo link: `[https://github.com/Samk709/banking-churn-retention-analytics.git]`
 
 ---
 
