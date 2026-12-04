@@ -1,0 +1,79 @@
+{
+  "name": "Retail Banking Churn Analytics",
+  "dataColors": [
+    "#1B365D",
+    "#2E86AB",
+    "#D64045",
+    "#F4A261",
+    "#2A9D8F",
+    "#6C757D",
+    "#457B9D",
+    "#E76F51"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B365D",
+  "tableAccent": "#2E86AB",
+  "good": "#2A9D8F",
+  "neutral": "#F4A261",
+  "bad": "#D64045",
+  "maximum": "#D64045",
+  "center": "#F4A261",
+  "minimum": "#2E86AB",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B365D"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B365D"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B365D"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#475569"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "visualHeader": [
+          {
+            "foreground": { "solid": { "color": "#1B365D" } },
+            "background": { "solid": { "color": "#FFFFFF" } }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F8FAFC" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

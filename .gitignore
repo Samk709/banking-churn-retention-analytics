@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Power BI temp / cache / backup files
+*.pbix~
+*.pbit~
+*.pbix.bak
+*.tmp
+.pbi/
+
+# Raw and generated dataset files (not redistributed; generate locally from Kaggle CSV)
+Churn_Modelling.csv
+data/processed/
+data/powerbi/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
